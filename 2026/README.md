@@ -17,4 +17,4 @@ lecture-only and has no exercises here.
 | [`02_dmrg`](02_dmrg) | DMRG in models and chemistry | Dr. Huanchen Zhai (Flatiron Institute) | Block2, pyblock | Mon Nov 30, 3:45–5:00 |
 | [`03_tensor_networks`](03_tensor_networks) | Tensor networks, quantum many-body and circuit simulation | Dr. Johnnie Gray (Caltech) | quimb | Tue Dec 1, 10:45–12:00 |
 | [`04_afqmc`](04_afqmc) | AFQMC | Prof. Sandeep Sharma (Caltech) with Dr. Ankit Mahajan (Flatiron Institute) | AFQMC code (TBD) | Wed Dec 2, 10:45–12:00 |
-| [`05_quantum_embedding`](05_quantum_embedding) | Quantum embedding | Prof. Tianyu Zhu (Yale University) | Embedding code (TBD) | Wed Dec 2, 3:45–5:00 |
+| [`05_quantum_embedding`](05_quantum_embedding) | Quantum embedding | Prof. Tianyu Zhu (Yale University) | fcDMFT | Wed Dec 2, 3:45–5:00 |

@@ -1,0 +1,66 @@
+{
+ "description": "Diamond, gth-szv, gth-pade, GDF with weigend auxiliary basis, exxdiv=None. Band edges at Gamma in eV on n x n x n meshes that contain Gamma: highest valence and lowest conduction level. madelung is the Madelung constant of the supercell in eV.",
+ "hf": {
+  "2": {
+   "nk": 8,
+   "madelung": 9.254334427673841,
+   "valence": 18.456162611179828,
+   "conduction": 27.427542140149335,
+   "seconds": 51
+  },
+  "3": {
+   "nk": 27,
+   "madelung": 6.169556285115864,
+   "valence": 16.143578707626354,
+   "conduction": 26.516017330686193,
+   "seconds": 81
+  },
+  "4": {
+   "nk": 64,
+   "madelung": 4.627167213836891,
+   "valence": 14.91647921823863,
+   "conduction": 26.217008256072187,
+   "seconds": 224
+  },
+  "5": {
+   "nk": 125,
+   "madelung": 3.7017337710696325,
+   "valence": 14.129056405963855,
+   "conduction": 26.097751367877077,
+   "seconds": 410
+  },
+  "6": {
+   "nk": 216,
+   "madelung": 3.084778142558016,
+   "valence": 13.577889673438994,
+   "conduction": 26.043413653339357,
+   "seconds": 894
+  }
+ },
+ "ccsd": {
+  "2": {
+   "nk": 8,
+   "madelung": 9.254334427673841,
+   "hf_valence": 18.456162731332167,
+   "hf_conduction": 27.42754228810806,
+   "valence": 18.887820129125135,
+   "conduction": 26.73470297607408,
+   "weight_valence": 0.9783182672201547,
+   "weight_conduction": 0.9743493106228845,
+   "e_corr": -0.11866746785795539,
+   "seconds": 39
+  },
+  "3": {
+   "nk": 27,
+   "madelung": 6.169556285115864,
+   "hf_valence": 16.143578721566257,
+   "hf_conduction": 26.516017276113665,
+   "valence": 17.139385311543606,
+   "conduction": 25.07621820581629,
+   "weight_valence": 0.9730704817703304,
+   "weight_conduction": 0.9676951345901607,
+   "e_corr": -0.1186841008918076,
+   "seconds": 3192
+  }
+ }
+}

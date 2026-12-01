@@ -1,0 +1,17 @@
+[workspace]
+name = "winter-school-2026-exercises"
+channels = ["conda-forge"]
+platforms = ["linux-64", "osx-arm64", "osx-64", "win-64"]
+
+[tasks]
+lab = "jupyter lab"
+strip = "python strip.py"
+
+[dependencies]
+python = "3.14.*"
+jupyterlab = ">=4"
+numpy = ">=2"
+matplotlib-base = ">=3.10"
+networkx = ">=3"
+quimb = ">=1.16.0,<2"
+cotengra = ">=0.8.4,<0.9"

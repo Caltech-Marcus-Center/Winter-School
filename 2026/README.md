@@ -18,3 +18,4 @@ lecture-only and has no exercises here.
 | [`03_tensor_networks`](03_tensor_networks) | Tensor networks, quantum many-body and circuit simulation | Dr. Johnnie Gray (Caltech) | quimb | Tue Dec 1, 10:45–12:00 |
 | [`04_afqmc`](04_afqmc) | AFQMC | Prof. Sandeep Sharma (Caltech) with Dr. Ankit Mahajan (Flatiron Institute) | AFQMC code (TBD) | Wed Dec 2, 10:45–12:00 |
 | [`05_quantum_embedding`](05_quantum_embedding) | Quantum embedding | Prof. Tianyu Zhu (Yale University) | fcDMFT | Wed Dec 2, 3:45–5:00 |
+| [`06_quantum_computing`](06_quantum_computing) | Quantum Computing | Prof. Lin Lin (Caltech) | | Thur Dec 3, 8:30 |
